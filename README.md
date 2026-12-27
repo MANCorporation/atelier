@@ -4,7 +4,7 @@ The place to make apps for MAN: draw the window, write what it does, press **Bui
 `.satch` that works on every MAN computer.
 
 Download [Atelier.satch](https://github.com/MANCorporation/atelier/releases/latest/download/Atelier.satch)
-and open it; MAN asks if you want to add it. It needs MAN 10 TEST 14 or newer, which is not out yet,
+and open it; MAN asks if you want to add it. It needs MAN 10 TEST 14 or newer,
 on a PC with an Intel or AMD processor.
 
 - **Draw.** Drag glass, buttons, words, fields and pictures anywhere in the window. Pink lines
