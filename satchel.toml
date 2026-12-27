@@ -1,0 +1,14 @@
+id = "com.mancorporation.atelier"
+name = "Atelier"
+version = "0.4.0"
+developer = "MAN Corporation"
+summary = "Design, write and build apps for MAN"
+keywords = ["developer", "code", "rust", "design", "satchel"]
+category = "development"
+
+[permissions.developer]
+reason = "To keep the apps you make in one folder and to open them for you"
+
+[permissions.internet]
+reason = "To set up Rust and to get the libraries your apps use"
+hosts = ["static.rust-lang.org", "crates.io", "*.crates.io", "github.com", "*.github.com", "*.githubusercontent.com"]

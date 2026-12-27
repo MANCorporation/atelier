@@ -1,0 +1,103 @@
+/* Atelier. The colours are in light.css and dark.css; on MAN the frame and the panels
+   (.sidebar-pane, .content-pane) are drawn by the desktop, like in Settings. */
+
+/* ── panels, where the desktop does not draw them ── */
+window.atelier.plain { background: linear-gradient(165deg, #22304f, #141f3a); }
+window.atelier.plain .sidebar-pane, window.atelier.plain .content-pane { margin: 8px; border-radius: 12px; background: var(--view-bg-color); }
+window.atelier.plain .sidebar-pane { margin-right: 0; }
+window.atelier .sidebar-pane, window.atelier .content-pane { color: var(--view-fg-color); }
+window.atelier headerbar { background: transparent; box-shadow: none; }
+
+/* ── the bar at the top ── */
+window.atelier menubar { background: transparent; box-shadow: none; border: none; }
+window.atelier menubar > item { border-radius: 9px; padding: 5px 9px; transition: background 160ms ease-out; }
+window.atelier menubar > item:hover, window.atelier menubar > item:selected { background: var(--at-hover); }
+.activity { min-width: 230px; min-height: 32px; padding: 0 16px; border-radius: 999px; background: var(--at-soft); border: 1px solid var(--at-line); font-size: 0.93em; transition: background 300ms ease-out, border-color 300ms ease-out; }
+.activity:hover { background: var(--at-hover); }
+.activity.busy { background: color-mix(in srgb, var(--accent-bg-color) 16%, transparent); border-color: color-mix(in srgb, var(--accent-bg-color) 40%, transparent); }
+.activity.good { background: rgb(30 180 115 / 17%); border-color: rgb(30 180 115 / 45%); }
+.activity.bad { background: rgb(240 60 85 / 15%); border-color: rgb(240 60 85 / 45%); }
+.activity progressbar > trough, .activity progressbar progress { min-height: 2px; }
+.go { transition: transform 420ms cubic-bezier(0.34, 1.56, 0.64, 1); }
+.go:active { transform: scale(0.9); transition: transform 90ms ease-out; }
+
+/* ── files ── */
+.app-name { font-weight: 700; }
+.app-about { font-size: 0.85em; color: var(--at-quiet); }
+.files { background: transparent; padding: 2px 0 8px; }
+.files > row { border-radius: 9px; margin: 1px 8px; min-height: 32px; transition: background 140ms ease-out; }
+.files > row:hover { background: var(--at-soft); }
+.files > row:selected { background: color-mix(in srgb, var(--accent-bg-color) 17%, transparent); color: inherit; }
+.k-code { color: var(--at-orange); } .k-window { color: var(--at-blue); } .k-settings { color: var(--at-violet); } .k-media { color: var(--at-green); } .k-folder, .k-other { color: var(--at-quiet); }
+.arrow { color: var(--at-quiet); transition: transform 200ms ease-out; }
+.arrow.open { transform: rotate(90deg); }
+
+/* ── tabs, and the choice between design and code ── */
+window.atelier tabbar, window.atelier tabbar .box, window.atelier tabbar tabbox { background: transparent; box-shadow: none; }
+window.atelier tabbar tabbox { padding: 2px 8px 6px; }
+window.atelier tabbar tab { border-radius: 9px; }
+window.atelier tabbar tab:selected { background: var(--at-hover); }
+.page-bar { padding: 7px 12px; border-top: 1px solid var(--at-line); border-bottom: 1px solid var(--at-line); }
+.segments { padding: 3px; border-radius: 999px; background: var(--at-soft); }
+.segments > button, .segments > button:first-child, .segments > button:last-child { min-height: 24px; min-width: 76px; margin: 0 1px; padding: 0 12px; border: none; border-radius: 999px; background: transparent; box-shadow: none; font-weight: 600; font-size: 0.93em; color: var(--at-quiet); transition: background 200ms ease-out, color 200ms ease-out; }
+.segments > button:hover { color: inherit; }
+.segments > button:checked { background: var(--accent-bg-color); color: var(--accent-fg-color); }
+
+/* ── the designer ── */
+.library { border-right: 1px solid var(--at-line); }
+.inspector { border-left: 1px solid var(--at-line); }
+.group { font-size: 0.8em; font-weight: 700; color: var(--at-quiet); margin: 12px 4px 4px; }
+.kinds { background: transparent; }
+.kinds > flowboxchild { padding: 3px; background: transparent; }
+.kind { min-height: 62px; padding: 8px 4px 6px; border-radius: 12px; font-weight: 500; font-size: 0.86em; background: var(--at-soft); border: 1px solid transparent; transition: transform 360ms cubic-bezier(0.34, 1.56, 0.64, 1), background 160ms ease-out, border-color 160ms ease-out; }
+.kind image { color: var(--at-blue); -gtk-icon-size: 22px; }
+.kind:hover { background: color-mix(in srgb, var(--accent-bg-color) 12%, transparent); border-color: color-mix(in srgb, var(--accent-bg-color) 45%, transparent); }
+.kind:active { transform: scale(0.94); transition: transform 90ms ease-out; }
+.stage { background-color: var(--at-stage); background-image: radial-gradient(var(--at-dot) 1px, transparent 1.4px); background-size: 20px 20px; }
+/* The app's own window: light or dark like Atelier, or navy when the app always is. */
+.mock { border-radius: 18px; color: var(--view-fg-color); background: var(--view-bg-color); border: 1px solid var(--at-line); box-shadow: 0 18px 50px var(--at-shadow), 0 2px 8px var(--at-shadow); }
+.mock.navy { color: #eaf0ff; background: linear-gradient(170deg, #263557, #18233f); border-color: rgb(255 255 255 / 16%); border-top-color: rgb(255 255 255 / 38%); --window-fg-color: #eaf0ff; --view-fg-color: #eaf0ff; --view-bg-color: rgb(30 43 76); --card-fg-color: #eaf0ff; --card-bg-color: rgb(255 255 255 / 8%); --card-shade-color: rgb(0 0 0 / 30%); }
+.mock-title { font-weight: 700; font-size: 0.93em; }
+.mock-close { opacity: 0.6; }
+@keyframes spring-in { from { transform: scale(0.72); opacity: 0; } 60% { transform: scale(1.05); opacity: 1; } to { transform: scale(1); } }
+.spring-in { animation: spring-in 380ms ease-out; }
+.chip { border-radius: 999px; padding: 3px 11px; min-height: 26px; }
+.chip:checked { background: var(--accent-bg-color); color: var(--accent-fg-color); }
+.hint { padding: 12px 14px; border-radius: 12px; background: var(--at-soft); color: var(--at-quiet); }
+
+/* ── code ── */
+.code { font-family: monospace; font-size: 11pt; }
+.note { font-family: sans-serif; font-size: 9pt; padding: 1px 10px; border-radius: 999px; animation: rise 220ms ease-out; }
+.note-error { color: var(--at-red); background: rgb(240 60 85 / 16%); } .note-warning { color: var(--at-gold); background: rgb(240 165 40 / 18%); }
+.hover { padding: 8px 10px; }
+GtkSourceAssistant { background: transparent; box-shadow: none; }
+GtkSourceAssistant > contents { background: var(--popover-bg-color); color: var(--popover-fg-color); border: 1px solid var(--at-line); border-radius: 12px; padding: 5px; box-shadow: 0 8px 26px var(--at-shadow); }
+GtkSourceAssistant .cell { padding: 3px 7px; background: transparent; }
+GtkSourceAssistant .selected { background: color-mix(in srgb, var(--accent-bg-color) 26%, transparent); }
+
+/* ── issues and output ── */
+@keyframes rise { from { transform: translateY(14px); opacity: 0; } to { transform: none; opacity: 1; } }
+.lower { border-top: 1px solid var(--at-line); }
+.issues { background: transparent; }
+.issues > row { background: transparent; }
+.issue { animation: rise 260ms ease-out; margin: 4px 12px; padding: 12px 14px; border-radius: 12px; background: var(--at-soft); border: 1px solid var(--at-line); }
+.issue:hover { background: var(--at-hover); }
+.issue-code { font-family: monospace; padding: 4px 10px; border-radius: 8px; background: var(--at-soft); }
+.is-error { color: var(--at-red); } .is-warning { color: var(--at-gold); } .fix { color: var(--at-green); }
+.output { font-family: monospace; font-size: 10pt; background: transparent; }
+
+/* ── the first window ── */
+.hero-title { font-size: 2.3em; font-weight: 800; letter-spacing: -0.02em; }
+.hero-about { font-size: 1.08em; color: var(--at-quiet); }
+.first { padding: 14px 16px; border-radius: 16px; background: var(--at-soft); border: 1px solid var(--at-line); box-shadow: none; transition: transform 420ms cubic-bezier(0.34, 1.56, 0.64, 1), background 180ms ease-out, border-color 180ms ease-out; }
+.first:hover { background: var(--at-hover); border-color: color-mix(in srgb, var(--accent-bg-color) 50%, transparent); }
+.first:active { transform: scale(0.98, 0.95); transition: transform 90ms ease-out; }
+.first-name { font-weight: 700; font-size: 1.05em; }
+.first-about { font-weight: 400; color: var(--at-quiet); font-size: 0.93em; }
+.first-icon { min-width: 42px; min-height: 42px; border-radius: 12px; color: white; -gtk-icon-size: 20px; }
+.first-icon.blue { background: linear-gradient(150deg, #5b93f5, #2452c4); } .first-icon.warm { background: linear-gradient(150deg, #ffa866, #f0527f); } .first-icon.violet { background: linear-gradient(150deg, #a888f7, #6a3fd0); }
+.recents { background: transparent; }
+.recents > row { border-radius: 10px; margin: 1px 8px; padding: 6px 8px; }
+.recents > row:hover { background: var(--at-soft); }
+window.atelier undershoot, window.atelier .library overshoot, window.atelier .inspector overshoot { background: none; box-shadow: none; }
+textview.code border, textview.code gutter, textview.code gutterrenderer { background: transparent; }

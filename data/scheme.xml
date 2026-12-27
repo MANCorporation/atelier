@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Atelier's code colours. {names} are filled in by editor.rs, once for light and once for dark. -->
+<style-scheme id="{id}" name="{id}" version="1.0">
+  <style name="text" foreground="{ink}"/>
+  <style name="selection" background="{selection}"/>
+  <style name="current-line" background="{line}"/>
+  <style name="current-line-number" foreground="{ink}" background="{line}" bold="true"/>
+  <style name="line-numbers" foreground="{faint}"/>
+  <style name="bracket-match" background="{selection}" bold="true"/>
+  <style name="search-match" foreground="#241a00" background="#ffcf70"/>
+  <style name="snippet-focus" background="{selection}"/>
+  <style name="def:comment" foreground="{quiet}" italic="true"/>
+  <style name="def:string" foreground="{green}"/><style name="def:special-char" foreground="{gold}"/>
+  <style name="def:number" foreground="{gold}"/><style name="def:boolean" foreground="{gold}"/><style name="def:constant" foreground="{gold}"/>
+  <style name="def:keyword" foreground="{pink}"/><style name="def:statement" foreground="{pink}"/><style name="def:preprocessor" foreground="{lilac}"/>
+  <style name="def:type" foreground="{aqua}"/><style name="def:function" foreground="{blue}"/><style name="def:identifier" foreground="{ink}"/>
+  <style name="xml:element-name" foreground="{blue}"/><style name="xml:attribute-name" foreground="{lilac}"/>
+  <style name="def:error" foreground="{red}" underline="true"/>
+</style-scheme>
